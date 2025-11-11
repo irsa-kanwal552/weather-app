@@ -1,0 +1,129 @@
+.weather {
+  place-self: center;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px);
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+  transition: all 0.5s ease;
+  padding: 1rem;
+  background-image: linear-gradient(45deg,rgb(143, 140, 2),rgb(241, 119, 119));
+}
+
+/* Small height when only search bar is visible */
+.weather.collapsed {
+  height: 100px;
+}
+
+/* Expand height when data is visible */
+.weather.expanded {
+  height: auto;
+  padding-bottom: 1.5rem;
+}
+
+/* SEARCH BAR */
+.search-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  padding: 8px 12px;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #fff;
+  font-size: 1rem;
+  flex: 1;
+}
+
+.search-bar img {
+  width: 22px;
+  cursor: pointer;
+}
+
+/* WEATHER CARD */
+.weather-card {
+  margin-top: 1.5rem;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.weather-icon {
+  width: 90px;
+  margin-top: 0.5rem;
+}
+
+.temperature {
+  font-size: 3rem;
+  font-weight: 600;
+  margin: 0.5rem 0;
+}
+
+.location {
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+/* DATA GRID */
+.weather-data {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+    
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  padding: 0.5rem 0.7rem;
+  justify-content: space-between;
+}
+
+.col img {
+  width: 24px;
+}
+
+.col p {
+  font-size: 1.1rem;
+  margin: 0.3rem 0;
+  font-weight: 600;
+}
+
+/* NEW SEARCH BUTTON */
+.new-search-btn {
+  margin-top: 1.3rem;
+  background: linear-gradient(90deg, #c775f6, #2563eb);
+  border: none;
+  color: white;
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.new-search-btn:hover {
+  background: linear-gradient(90deg, #af31f8, #1e40af);
+  transform: translateY(-2px);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
